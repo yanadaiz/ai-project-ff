@@ -29,4 +29,4 @@
 - [pendulum_live.py](pendulum_live.py) строит графики и записывает измерения.
 - [pico_monitor.py](pico_monitor.py) выводит события в терминал при запуске с `--gp26`.
 - [main.c](main.c) содержит код для Pico SDK. Для сборки задайте `PICO_SDK_PATH`, затем выполните `cmake -S . -B build -DPICO_BOARD=pico` и `cmake --build build`.
-- [Видео установки](https://github.com/yanadaiz/ai-project-ff/releases/tag/v1.0) показывает установку.
+- [Видео установки](video.mp4) показывает установку.
